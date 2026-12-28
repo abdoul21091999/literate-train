@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import "./globals.css";
 
@@ -31,7 +32,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
         </main>
         <footer className="border-t border-border py-6 text-center text-xs text-muted">
-          SenTrajet — {new Date().getFullYear()} · Fait avec ❤️ au Sénégal
+          <p>SenTrajet — {new Date().getFullYear()} · Fait avec ❤️ au Sénégal</p>
+          <Link
+            href="/politique-de-confidentialite"
+            className="mt-1 inline-block hover:text-foreground hover:underline"
+          >
+            Politique de confidentialité
+          </Link>
         </footer>
       </body>
     </html>
