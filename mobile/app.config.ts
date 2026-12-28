@@ -38,7 +38,11 @@ const config: ExpoConfig = {
     supabaseUrl: process.env.EXPO_PUBLIC_SUPABASE_URL,
     supabaseAnonKey: process.env.EXPO_PUBLIC_SUPABASE_ANON_KEY,
     apiBaseUrl: process.env.EXPO_PUBLIC_API_BASE_URL,
+    eas: {
+      projectId: "e8ac4737-7855-4327-b01c-946632d4b929",
+    },
   },
+  owner: "abdoul194",
 };
 
 export default config;
