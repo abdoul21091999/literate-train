@@ -14,6 +14,8 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+// Force a fresh Vercel build so NEXT_PUBLIC_ env vars get re-inlined
+// after the Supabase project migration.
 export const metadata: Metadata = {
   title: "SenTrajet — Covoiturage interurbain au Sénégal",
   description:
