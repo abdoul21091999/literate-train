@@ -41,7 +41,8 @@ export default function SignupScreen({ navigation }: Props) {
     setLoading(false);
 
     if (error) {
-      setError("Une erreur est survenue, réessayez.");
+      // TEMP: surfacing the real error message for diagnosis.
+      setError(`Erreur: ${error.message} (${error.status ?? "?"})`);
       return;
     }
 
